@@ -61,4 +61,4 @@
 
 > 本注释怀着谦卑服事的心免费公开，并非为了取代经典纸本注释或各家优秀译本，而是盼望为认真研读圣经的信徒与教导者提供连贯、扎实且连结原文的释经资源。
 
-数字流通依据 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 授权免费分享（请标示出处 **[Eliran Wong](https://github.com/eliranwong)** 与 `https://accordbible.org`）。**纸本出版**或商业用途请洽 <support@accordbible.org>。详见 [`LICENSE.md`](LICENSE.md)。
+版权所有 © 2027 **[黄以乐牧师（Eliran Wong）](https://github.com/eliranwong)**。数字流通依据 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 授权免费分享（请标示出处 **[Eliran Wong](https://github.com/eliranwong)** 与 `https://accordbible.org`）。**纸本出版**或商业用途请洽 <support@accordbible.org>。详见 [`LICENSE.md`](LICENSE.md)。
